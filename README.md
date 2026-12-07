@@ -25,17 +25,16 @@ Hi, I'm senior software developer interested in browser-based apps, linux, micro
 
 ### SVG Forge
 
-A collection of SVG tools and experiments.
+A collection of SVG tools and experiments. Explore projects, tutorials at [SVG Forge](https://svgforge.github.io) website.
 
-- [SVG Forge](https://svgforge.github.io) — Explore the project and its tools, tutorials.
 - [svgforge-ng](https://github.com/svgforge/svgforge-ng) — Create icon sets from your favorite SVGs. See [CSS-Tricks’ article on SVG symbols](https://css-tricks.de/svg-symbol-good-choice-icons/) to learn how the approach works.
-- [svgforge](https://github.com/svgforge/svgforge) - Original fork of svg-sprite port to ES6, Promise API, Web Workers. Now I'm focused on svgsprite-ng
+- [svgforge](https://github.com/svgforge/svgforge) - Original fork of svg-sprite port to ES6, Promise API, Web Workers. Now I'm focused on `svgsprite-ng`
 - [Sprite Viewer](https://github.com/svgforge/spriteviewer) — A Python GUI for finding and viewing icons embedded in SVG files.
 - [SF Icon Manager](https://github.com/svgforge/sf-icon-manager) — A WordPress plugin for using SVG fragments in the Gutenberg editor or classic themes.
 - [Random Icon Generator](https://atelier-64.whar.workers.dev) — Generate a favicon or logo with this Cloudflare Workers-powered app. The project is [atelier-64](https://github.com/svgforge/atelier-64).
 
 ## Demos & Tests
-- [SVG Morph with SVG Fragments](https://svgforge.github.io/sprite-animate/) — A GSAP-powered web component generated with `svgforge-cli`.
+- [SVG Morph with SVG Fragments](https://svgforge.github.io/sprite-animate/) — A GSAP-powered web component morph between icons generated from `svgforge-ng`.
 - [Color Scheme Generator for Websites](https://spotlighton.github.io/harmony-website-colors/) — Really usefull tool to find a perfect color scheme and export it.
 
 ## About me
