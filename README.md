@@ -13,7 +13,7 @@ Hi, I'm senior software developer interested in browser-based apps, linux, micro
 
 - [jpegtran-js](https://github.com/SpotlightOn/jpegtran-js) — Losslessly transform JPEG images with a JavaScript/TypeScript API or CLI, unofficial WebAssembly build of `jpegtran`.
 - [jxltran-js](https://github.com/SpotlightOn/jxltran-js) — Losslessly transform JPEG XL images with a JavaScript/TypeScript API or CLI, unofficial WebAssembly build of `jxltran`.
-- [lossless-rotate](https://github.com/SpotlightOn/lossless-rotate) — A pure JavaScript approach to lossless JPEG rotation. It also supports rotating AVIF images.
+- [lossless-rotate](https://github.com/SpotlightOn/lossless-rotate) — A pure JavaScript approach to lossless JPEG rotation / crop. It also supports rotating AVIF images.
 
 ### Desktop apps
 
