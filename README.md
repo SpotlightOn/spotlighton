@@ -31,7 +31,7 @@ A collection of SVG tools and experiments. Explore projects, tutorials at [SVG F
 - [svgforge](https://github.com/svgforge/svgforge) - Original fork of svg-sprite port to ES6, Promise API, Web Workers. Now I'm focused on `svgsprite-ng`
 - [Sprite Viewer](https://github.com/svgforge/spriteviewer) — A Python GUI for finding and viewing icons embedded in SVG files.
 - [SF Icon Manager](https://github.com/svgforge/sf-icon-manager) — A WordPress plugin for using SVG fragments in the Gutenberg editor or classic themes.
-- [Random Icon Generator](https://atelier-64.whar.workers.dev) — Generate a favicon or logo with this Cloudflare Workers-powered app. The project is [atelier-64](https://github.com/svgforge/atelier-64).
+- [Atelier-64](https://github.com/svgforge/atelier-64) — Generate a favicon or logo with this Cloudflare Workers-powered app. The project is [atelier-64](https://atelier-64.whar.workers.dev).
 
 ## Demos & Tests
 - [SVG Morph with SVG Fragments](https://svgforge.github.io/sprite-animate/) — A GSAP-powered web component morph between icons generated from `svgforge-ng`.
