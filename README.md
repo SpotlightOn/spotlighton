@@ -1,9 +1,7 @@
 
 # SpotLight On
 
-<img src="favicon.svg" alt="SpotLight On" width="40" height="40px" />
-
-**Share the code, share the love.**
+<img src="spider-hi.gif" alt="SpotLight On" width="auto" height="auto" />
 
 Hi, I'm senior software developer interested in browser-based apps, linux, microcontrollers and 3D experiments.
 
@@ -34,6 +32,7 @@ A collection of SVG tools and experiments. Explore projects, tutorials at [SVG F
 - [Atelier-64](https://github.com/svgforge/atelier-64) — Generate a favicon or logo with this Cloudflare Workers-powered app. The project is [atelier-64](https://atelier-64.whar.workers.dev).
 
 ## Demos & Tests
+- [Cloudflare AI Chat](https://github.com/SpotlightOn/cf-ai-chat) — A AI chat support all models offered by cloudflare for text & image. I may add audio & video soon.
 - [SVG Morph with SVG Fragments](https://svgforge.github.io/sprite-animate/) — A GSAP-powered web component morph between icons generated from `svgforge-ng`.
 - [Color Scheme Generator for Websites](https://spotlighton.github.io/harmony-website-colors/) — Really usefull tool to find a perfect color scheme and export it.
 
